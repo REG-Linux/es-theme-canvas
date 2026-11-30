@@ -282,7 +282,7 @@
               {
                 "type": "image",
                 "id": "levelIcon",
-                "src": "{item.kind == \"brightness\" ? \":/level_brightness.svg\" : item.value == 0 ? \":/level_volume_mute.svg\" : \":/level_volume.svg\"}",
+                "src": "{item.kind == \"brightness\" ? \":/level_brightness.svg\" : item.output == \"headphones\" ? (item.value == 0 || item.muted ? \":/level_headphones_mute.svg\" : \":/level_headphones.svg\") : item.value == 0 || item.muted ? \":/level_volume_mute.svg\" : \":/level_volume.svg\"}",
                 "fit": "contain",
                 "tint": "$menuTextColor",
                 "style": {"height": "{0.05 * screen.h}", "margin": ["0.6vw", 0, 0, 0]}
