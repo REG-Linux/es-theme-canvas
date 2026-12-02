@@ -312,7 +312,7 @@
                 "text": "{item.label}",
                 "font": "$(themeDir)/../_inc/fonts/Inter-Regular.otf",
                 "fontMenu": true,
-                "fontSize": "3.5vmin",
+                "fontSize": "2.8vmin",
                 "align": "center",
                 "style": {"color": "$menuTextColor", "height": "{0.05 * screen.h}"}
               }
