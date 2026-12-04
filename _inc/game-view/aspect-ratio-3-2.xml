@@ -361,13 +361,13 @@
     </image>
 
     <rating name="md_rating">
-      <pos>0.208 0.61</pos>
-      <size>0 0.027</size>
+      <pos>0.2198 0.61</pos>
+      <size>0 0.025</size>
     </rating>
 
     <datetime name="md_releasedate">
       <pos>0.061 0.608</pos>
-      <size>0.075 ${metaDatafontSize}</size>
+      <size>0.088 ${metaDatafontSize}</size>
       <fontSize>${metaDatafontSize}</fontSize>
     </datetime>
 

@@ -1080,11 +1080,11 @@
           "props": [
             {
               "name": "pos",
-              "value": "0.208 0.61"
+              "value": "0.2198 0.61"
             },
             {
               "name": "size",
-              "value": "0 0.027"
+              "value": "0 0.022"
             }
           ]
         },
@@ -1098,7 +1098,7 @@
             },
             {
               "name": "size",
-              "value": "0.075 ${metaDatafontSize}"
+              "value": "0.088 ${metaDatafontSize}"
             },
             {
               "name": "fontSize",

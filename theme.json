@@ -575,10 +575,6 @@
             {
               "name": "value",
               "value": "Unknown"
-            },
-            {
-              "name": "format",
-              "value": "%Y"
             }
           ]
         },

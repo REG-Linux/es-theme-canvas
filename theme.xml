@@ -169,7 +169,6 @@ License: Creative Commons CC-BY-NC-SA
 
     <datetime name="md_releasedate">
       <value>Unknown</value>
-      <format>%Y</format>
     </datetime>
 
     <datetime name="md_lastplayed">

@@ -1066,7 +1066,7 @@
           "props": [
             {
               "name": "pos",
-              "value": "0.2075 0.61"
+              "value": "0.2193 0.61"
             },
             {
               "name": "size",
@@ -1084,7 +1084,7 @@
             },
             {
               "name": "size",
-              "value": "0.068 ${metaDatafontSize}"
+              "value": "0.088 ${metaDatafontSize}"
             },
             {
               "name": "fontSize",

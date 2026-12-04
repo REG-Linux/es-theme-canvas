@@ -89,7 +89,7 @@
     "aspect-ratio/maxWidth.1": {"by": "aspect-ratio", "default": "44.9%", "4-3": "40%"},
     "aspect-ratio/maxHeight.1": {"by": "aspect-ratio", "default": "38%", "4-3": "42%"},
     "aspect-ratio/left.4": {"by": "aspect-ratio", "default": "6.25%", "4-3": "6.1%", "3-2": "6.1%"},
-    "aspect-ratio/width.4": {"by": "aspect-ratio", "default": "6.8%", "4-3": "7.5%", "3-2": "7.5%"},
+    "aspect-ratio/width.4": {"by": "aspect-ratio", "default": "8.8%"},
     "aspect-ratio/height.7": {"by": "aspect-ratio", "default": "2.8%", "16-10": "5%"},
     "aspect-ratio/top.3": {"by": "aspect-ratio", "default": "54%", "16-10": "52.8%"},
     "aspect-ratio/top.4": {"by": "aspect-ratio", "default": "60.8%", "16-10": "60.2%"},
@@ -100,12 +100,7 @@
       "3-2": "18.2%"
     },
     "aspect-ratio/width.5": {"by": "aspect-ratio", "default": "9.4%", "4-3": "9%", "3-2": "9%"},
-    "aspect-ratio/left.6": {
-      "by": "aspect-ratio",
-      "default": "20.75%",
-      "4-3": "20.8%",
-      "3-2": "20.8%"
-    },
+    "aspect-ratio/left.6": {"by": "aspect-ratio", "default": "21.93%", "4-3": "21.98%", "3-2": "21.98%"},
     "aspect-ratio/top.5": {"by": "aspect-ratio", "default": "61%", "16-10": "60.3%"},
     "aspect-ratio/height.8": {
       "by": "aspect-ratio",
@@ -114,6 +109,11 @@
       "4-3": "2.7%",
       "3-2": "2.7%"
     },
+    "aspect-ratio/height.8b": {"by": "aspect-ratio", "default": "2.8%", "16-10": "2.7%", "4-3": "2.2%", "3-2": "2.5%", "1-1": "1.7%"},
+    "font-size/height.rating": {"by": "font-size", "default": "$aspect-ratio/height.8b", "small": "$aspect-ratio/height.8"},
+    "releasedate.fit": {"by": "font-size", "default": "{min((0.028 * min(screen.w, screen.h)), (0.028 * min(screen.w, screen.h)) * 0.083 * screen.w / max(1, textWidth(\"$(themeDir)/../_inc/fonts/Inter-Regular.otf\", (0.028 * min(screen.w, screen.h)), 0, game.releasedate != \"\" ? game.releasedate : tr(\"Unknown\"))))}", "small": "{min((0.028 * min(screen.w, screen.h)), (0.028 * min(screen.w, screen.h)) * 0.071 * screen.w / max(1, textWidth(\"$(themeDir)/../_inc/fonts/Inter-Regular.otf\", (0.028 * min(screen.w, screen.h)), 0, game.releasedate != \"\" ? game.releasedate : tr(\"Unknown\"))))}"},
+    "releasedate.fontSize": {"by": "metadata", "default": "$releasedate.fit", "off": "3.5vmin"},
+    "gamelist/detailed.md_releasedate.ownFontSize@env.screen": {"by": "env.screen", "default": "$releasedate.fontSize", "0|1||": "2.6vmin", "1|1||": "2.6vmin"},
     "descriptionLineSpacing": {"by": "aspect-ratio", "default": 1.1, "3-2": 1.5},
     "aspect-ratio/height.9": {
       "by": "aspect-ratio",
@@ -1168,7 +1168,7 @@
     "metadata/height.7": {"by": "metadata", "default": "$aspect-ratio/height.7", "off": "auto"},
     "metadata/left.8": {"by": "metadata", "default": "$font-size/left.9", "off": 0},
     "metadata/top.7": {"by": "metadata", "default": "$font-size/top.8", "off": 0},
-    "metadata/height.8": {"by": "metadata", "default": "$aspect-ratio/height.8", "off": "100%"},
+    "metadata/height.8": {"by": "metadata", "default": "$font-size/height.rating", "off": "100%"},
     "metadata/aspectRatio.1": {"by": "metadata", "default": 5},
     "metadata/width.7": {"by": "metadata", "default": "auto", "off": "100%"},
     "metadata/fontSize.2": {"by": "metadata", "default": "2.6vmin", "off": "3.5vmin"},

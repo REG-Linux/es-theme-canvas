@@ -1057,7 +1057,7 @@
       "id": "md_releasedate",
       "text": "{game.releasedate != \"\" ? game.releasedate : tr(\"Unknown\")}",
       "font": "../_inc/fonts/Inter-Regular.otf",
-      "fontSize": "$gamelist/detailed.md_releasedate.fontSize@env.screen",
+      "fontSize": "$gamelist/detailed.md_releasedate.ownFontSize@env.screen",
       "valign": "center",
       "lineHeight": 1.2,
       "style": {
