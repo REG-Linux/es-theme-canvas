@@ -641,6 +641,16 @@
       "pastel": "#555555ff",
       "purple": "#2a2929ff"
     },
+    "gameCountColor": {
+      "by": "color-scheme",
+      "default": "#ebca80ff",
+      "beige": "#3a6b6cff",
+      "dark": "#ccccccff",
+      "light": "#222222ff",
+      "neon": "#d43ff4ff",
+      "pastel": "#85a5c5ff",
+      "purple": "#382a6aff"
+    },
     "color-scheme/src.1": {
       "by": "color-scheme",
       "default": "../wallpapers/retro.webp",
