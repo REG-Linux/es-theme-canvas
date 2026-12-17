@@ -37,7 +37,7 @@
                   {
                     "type": "image",
                     "id": "logo",
-                    "src": "{firstFile(item.marquee)}",
+                    "src": "{firstFile(item.wheel, item.marquee)}",
                     "fit": "contain",
                     "style": {
                       "position": "absolute",
@@ -64,7 +64,7 @@
                       "height": "100%",
                       "color": "#000000ff"
                     },
-                    "visible": "{firstFile(item.marquee) == \"\"}"
+                    "visible": "{firstFile(item.wheel, item.marquee) == \"\"}"
                   },
                   {
                     "id": "badges",

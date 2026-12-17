@@ -329,7 +329,7 @@ License: Creative Commons CC-BY-NC-SA
       <logoRotation>-7</logoRotation>
       <logoRotationOrigin>5 0.5</logoRotationOrigin>
       <logoAlignment>center</logoAlignment>
-      <imageSource>marquee</imageSource>
+      <imageSource>wheel</imageSource>
     </gamecarousel>
   </view>
 
