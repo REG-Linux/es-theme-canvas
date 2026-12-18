@@ -144,7 +144,7 @@
                   "zIndex": 5.0
                 }
               },
-              {"use": "gameCount", "style": {"top": "95%"}}
+              {"use": "gameCount", "style": {"top": "101%"}}
             ]
           },
           "style": {
